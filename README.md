@@ -63,3 +63,19 @@ Abdul Rehman Sheriff
 
 Integrated M.Tech – Software Engineering
 Vellore Institute of Technology (VIT)
+
+
+
+## Dataset Information
+
+The original dataset used during academic development is not currently included in this repository.
+
+To execute the Python implementation, place a compatible CSV dataset named `Heart_Disease.csv` in the project root directory.
+
+The dataset must contain clinical features and a target column indicating heart disease status.
+
+## Project Documentation
+
+The original academic project report is available in this repository as a PDF file.
+
+Note: The Python implementation is a recreated version based on the documented project methodology.
